@@ -54,12 +54,13 @@ freight-rate-prediction/
    ```
    *(To skip the 13-model CV benchmark and fit the selected tuned model directly, run `python main.py --skip-cv`.)*
 
-4. **Run training, inference, or validation individually:**
+4. **Run training, inference, validation, or the Chrome Web Dashboard individually:**
    ```bash
    python train.py
    python predict.py
    python score.py --predictions validation_predictions.csv --december-predictions outputs/december_predictions.csv
    python -m src.report_builder
+   python app.py   # Opens interactive dashboard at http://127.0.0.1:5000 in Chrome
    ```
 
 ## Key Methodology Highlights
