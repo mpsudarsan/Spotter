@@ -1,0 +1,226 @@
+{
+  "shapes": {
+    "train_test": [
+      48000,
+      16
+    ],
+    "validation": [
+      12000,
+      14
+    ],
+    "template": [
+      12000,
+      2
+    ],
+    "december_chart_inputs": [
+      31,
+      7
+    ]
+  },
+  "duplicates": {
+    "train_exact_rows": 0,
+    "train_duplicate_load_id": 0,
+    "val_exact_rows": 0,
+    "val_duplicate_load_id": 0,
+    "template_order_matches_val": true
+  },
+  "missing_values": {
+    "train": {
+      "weight": 300,
+      "market_index": 374
+    },
+    "validation": {
+      "weight": 165,
+      "market_index": 249
+    }
+  },
+  "date_ranges": {
+    "train_min": "2025-01-01",
+    "train_max": "2025-10-31",
+    "train_unique_days": 304,
+    "val_min": "2025-11-01",
+    "val_max": "2025-12-31",
+    "val_unique_days": 61
+  },
+  "data_quality_findings": {
+    "negative_weights_train_count": 292,
+    "negative_weights_val_count": 145,
+    "corr_rpm_pos_weight": 0.18902086266490326,
+    "corr_rpm_neg_weight_raw": -0.15937629954899746,
+    "corr_rpm_neg_weight_abs": 0.15937629954899746,
+    "target_outliers_count": 669,
+    "target_outliers_pct": 1.39375,
+    "target_outliers_low_rpm_lt_1": 329,
+    "target_outliers_high_rpm_gt_4": 340,
+    "train_circuity_median": 1.1822307771142353,
+    "val_circuity_median": 1.1822377947096356,
+    "unseen_pickup_cities_in_val": [
+      "Allentown",
+      "Charlotte",
+      "Chicago",
+      "Jackson",
+      "Knoxville",
+      "Laredo",
+      "Norfolk",
+      "San Diego"
+    ],
+    "unseen_delivery_cities_in_val": [
+      "Allentown",
+      "Charlotte",
+      "Chicago",
+      "Jackson",
+      "Knoxville",
+      "Laredo",
+      "Norfolk",
+      "San Diego"
+    ]
+  },
+  "target_summary_train": {
+    "posted_rate_mean": 2373.980682291666,
+    "posted_rate_median": 2030.76,
+    "posted_rate_std": 1486.4932447622944,
+    "posted_rate_min": 57.22,
+    "posted_rate_max": 25533.0,
+    "rpm_clean_mean": 2.186475080328552,
+    "rpm_clean_median": 2.1452811639795515
+  },
+  "equipment_clean_rpm": {
+    "Dry Van": {
+      "count": 26836,
+      "mean_rpm": 2.0868772151017962,
+      "median_rpm": 2.0457697622752233
+    },
+    "Flatbed": {
+      "count": 8628,
+      "mean_rpm": 2.2628667446359585,
+      "median_rpm": 2.219514042565491
+    },
+    "Reefer": {
+      "count": 11867,
+      "mean_rpm": 2.356164220935355,
+      "median_rpm": 2.311901617695609
+    }
+  },
+  "quote_signal_monthly_train": [
+    {
+      "month": "2025-01",
+      "n": 4918,
+      "mean_rpm": 2.1002208158922437,
+      "mean_qs": 2.068436260675071,
+      "mean_market_index": 0.9266961122490781,
+      "corr_rpm_qs": 0.44670295035758156,
+      "corr_qs_distance": -0.7212250909481013,
+      "frac_abs_diff_lt_0_1": 0.983529890199268
+    },
+    {
+      "month": "2025-02",
+      "n": 4337,
+      "mean_rpm": 2.1228854480398422,
+      "mean_qs": 2.0971300230574133,
+      "mean_market_index": 0.9959967193675888,
+      "corr_rpm_qs": 0.4790422823156839,
+      "corr_qs_distance": -0.7150791901909729,
+      "frac_abs_diff_lt_0_1": 0.9868572746137884
+    },
+    {
+      "month": "2025-03",
+      "n": 5036,
+      "mean_rpm": 2.206131707773711,
+      "mean_qs": 2.179538661636219,
+      "mean_market_index": 1.0728797656249998,
+      "corr_rpm_qs": 0.4858422022906781,
+      "corr_qs_distance": -0.6974141438655279,
+      "frac_abs_diff_lt_0_1": 0.9859015091342335
+    },
+    {
+      "month": "2025-04",
+      "n": 4819,
+      "mean_rpm": 2.210308681757139,
+      "mean_qs": 1.9633883523552604,
+      "mean_market_index": 1.2076491478696743,
+      "corr_rpm_qs": -0.4717421559603037,
+      "corr_qs_distance": 0.713191677134608,
+      "frac_abs_diff_lt_0_1": 0.168292176800166
+    },
+    {
+      "month": "2025-05",
+      "n": 4913,
+      "mean_rpm": 2.2601064958987447,
+      "mean_qs": 1.9128285914919598,
+      "mean_market_index": 1.3014521519507187,
+      "corr_rpm_qs": -0.4592295037448686,
+      "corr_qs_distance": 0.7246085864981514,
+      "frac_abs_diff_lt_0_1": 0.16832892326480764
+    },
+    {
+      "month": "2025-06",
+      "n": 4783,
+      "mean_rpm": 2.3324837814884014,
+      "mean_qs": 2.2960069307965716,
+      "mean_market_index": 1.280315676017718,
+      "corr_rpm_qs": 0.47663172141391147,
+      "corr_qs_distance": -0.6998301774409067,
+      "frac_abs_diff_lt_0_1": 0.9868283504076939
+    },
+    {
+      "month": "2025-07",
+      "n": 4912,
+      "mean_rpm": 2.2559522403440386,
+      "mean_qs": 1.922996532980456,
+      "mean_market_index": 1.2008926579163248,
+      "corr_rpm_qs": -0.4683451936162611,
+      "corr_qs_distance": 0.7161182284061467,
+      "frac_abs_diff_lt_0_1": 0.1634771986970684
+    },
+    {
+      "month": "2025-08",
+      "n": 4759,
+      "mean_rpm": 2.188584370966633,
+      "mean_qs": 2.0521998108846398,
+      "mean_market_index": 0.9814802052475666,
+      "corr_rpm_qs": -0.013595218943453587,
+      "corr_qs_distance": 0.01520229420931979,
+      "frac_abs_diff_lt_0_1": 0.22967009876024375
+    },
+    {
+      "month": "2025-09",
+      "n": 4670,
+      "mean_rpm": 2.2297249726276376,
+      "mean_qs": 2.1997849914346896,
+      "mean_market_index": 0.893038579435223,
+      "corr_rpm_qs": 0.4814372474105243,
+      "corr_qs_distance": -0.7008266305077585,
+      "frac_abs_diff_lt_0_1": 0.9862955032119914
+    },
+    {
+      "month": "2025-10",
+      "n": 4853,
+      "mean_rpm": 2.2397625947405086,
+      "mean_qs": 1.942758493715228,
+      "mean_market_index": 0.9575017418416129,
+      "corr_rpm_qs": -0.43397322357729556,
+      "corr_qs_distance": 0.7151534645039874,
+      "frac_abs_diff_lt_0_1": 0.16010715021636102
+    }
+  ],
+  "quote_signal_monthly_val": [
+    {
+      "month": "2025-11",
+      "n": 5836,
+      "mean_qs": 2.055298032899246,
+      "std_qs": 0.2203358509953234,
+      "mean_market_index": 0.9187161195595175,
+      "corr_qs_distance": 0.01736930124054267,
+      "corr_qs_market_index": -0.037527790386468404
+    },
+    {
+      "month": "2025-12",
+      "n": 6164,
+      "mean_qs": 2.0475805889033096,
+      "std_qs": 0.21925114701833706,
+      "mean_market_index": 0.9346899369817578,
+      "corr_qs_distance": 0.005473530941034877,
+      "corr_qs_market_index": -0.023452600697051115
+    }
+  ]
+}
